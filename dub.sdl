@@ -1,0 +1,7 @@
+name "neko-edge-foundation"
+description "Offline-first node lifecycle and synchronization coordination"
+license "Apache-2.0"
+targetType "library"
+sourcePaths "source"
+importPaths "source"
+dependency "uim-foundation:core" version="==0.2.0"
